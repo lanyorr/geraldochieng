@@ -1,0 +1,99 @@
+<svg width="760" height="620" viewBox="0 0 760 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="card" x1="70" y1="40" x2="690" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#162434"/>
+      <stop offset="1" stop-color="#0B121E"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="180" y1="170" x2="610" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45F5FF"/>
+      <stop offset="1" stop-color="#00A8FF"/>
+    </linearGradient>
+    <linearGradient id="paint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF5A8D"/>
+      <stop offset="0.5" stop-color="#8E5CFF"/>
+      <stop offset="1" stop-color="#2FE6FF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="50" y="35" width="660" height="540" rx="30" fill="url(#card)" stroke="#2D425B"/>
+
+  <!-- Signboard -->
+  <rect x="135" y="120" width="490" height="300" rx="22" fill="#0D1928" stroke="#385978" stroke-width="2"/>
+
+  <!-- 3D SIGNAGE text -->
+  <g transform="translate(185 185)" filter="url(#glow)">
+    <!-- S -->
+    <path d="M0 0H74V24H24V53H74V76H0V54H50V24H0V0Z" fill="url(#neon)"/>
+    <path d="M74 0L87 -10V14L74 24V0Z" fill="#0090D7"/>
+    <path d="M74 53L87 43V66L74 76V53Z" fill="#0077BC"/>
+
+    <!-- I -->
+    <g transform="translate(95 0)">
+      <rect x="0" y="0" width="22" height="76" fill="url(#neon)"/>
+      <path d="M22 0L33 -9V67L22 76V0Z" fill="#0090D7"/>
+    </g>
+
+    <!-- G -->
+    <g transform="translate(131 0)">
+      <path d="M0 0H74V24H24V53H74V76H0V0Z" fill="url(#neon)"/>
+      <rect x="43" y="36" width="31" height="16" fill="#0D1928"/>
+      <path d="M74 0L87 -10V14L74 24V0Z" fill="#0090D7"/>
+      <path d="M74 53L87 43V66L74 76V53Z" fill="#0077BC"/>
+    </g>
+
+    <!-- N -->
+    <g transform="translate(228 0)">
+      <path d="M0 76V0H23L51 45V0H74V76H51L23 31V76H0Z" fill="url(#neon)"/>
+      <path d="M74 0L86 -9V67L74 76V0Z" fill="#0090D7"/>
+    </g>
+
+    <!-- A -->
+    <g transform="translate(328 0)">
+      <path d="M37 0L74 76H50L43 60H30L24 76H0L37 0ZM36 40L32 49H41L36 40Z" fill="url(#neon)"/>
+      <path d="M74 76L86 67L48 -9L37 0L74 76Z" fill="#0077BC"/>
+    </g>
+
+    <!-- G -->
+    <g transform="translate(423 0)">
+      <path d="M0 0H74V24H24V53H74V76H0V0Z" fill="url(#neon)"/>
+      <rect x="43" y="36" width="31" height="16" fill="#0D1928"/>
+      <path d="M74 0L87 -10V14L74 24V0Z" fill="#0090D7"/>
+      <path d="M74 53L87 43V66L74 76V53Z" fill="#0077BC"/>
+    </g>
+
+    <!-- E -->
+    <g transform="translate(520 0)">
+      <path d="M0 0H74V24H24V29H66V48H24V53H74V76H0V0Z" fill="url(#neon)"/>
+      <path d="M74 0L86 -9V67L74 76V0Z" fill="#0090D7"/>
+    </g>
+  </g>
+
+  <!-- Pen -->
+  <g transform="translate(520 430) rotate(-20)">
+    <rect x="0" y="0" width="170" height="30" rx="14" fill="#D9E7F3"/>
+    <rect x="120" y="0" width="50" height="30" rx="14" fill="#4C647A"/>
+    <path d="M-28 15L0 0V30L-28 15Z" fill="#D7B88F"/>
+    <path d="M-40 15L-28 8V22L-40 15Z" fill="#202A36"/>
+    <rect x="26" y="4" width="58" height="22" rx="9" fill="#93A8BC"/>
+  </g>
+
+  <!-- Paint splashes -->
+  <g>
+    <path d="M160 470C177 448 197 447 210 468C227 496 177 518 160 470Z" fill="url(#paint)" opacity="0.92"/>
+    <path d="M230 505C248 487 269 490 274 513C280 541 240 548 230 505Z" fill="#31E7FF" opacity="0.88"/>
+    <circle cx="305" cy="495" r="11" fill="#FF5A8D"/>
+    <circle cx="338" cy="520" r="14" fill="#8E5CFF"/>
+    <circle cx="278" cy="540" r="8" fill="#2FE6FF"/>
+  </g>
+
+  <!-- Hanging supports -->
+  <path d="M220 120V80" stroke="#617D98" stroke-width="5" stroke-linecap="round"/>
+  <path d="M540 120V80" stroke="#617D98" stroke-width="5" stroke-linecap="round"/>
+</svg>

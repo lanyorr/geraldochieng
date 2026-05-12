@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gerald Ochieng Signage & Branding Company</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:
+      radial-gradient(circle at 15% 10%, rgba(0,229,255,0.16), transparent 28%),
+      radial-gradient(circle at 85% 15%, rgba(131,58,180,0.14), transparent 30%),
+      #0b0f17;
+      color:#fff;
+      overflow-x:hidden;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      width:100%;
+      position:fixed;
+      top:0;
+      z-index:1000;
+      padding:18px 7%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:rgba(0,0,0,0.55);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:800;
+      color:#00e5ff;
+      letter-spacing:1px;
+    }
+
+    .logo span{
+      color:#fff;
+    }
+
+    nav ul{
+      display:flex;
+      gap:30px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      font-size:15px;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#00e5ff;
+    }
+
+    /* HERO */
+
+    .hero{
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:40px;
+      padding:0 7%;
+      background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+      url('assets/hero-3d-signage.svg') center/cover;
+      position:relative;
+    }
+
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(105deg, rgba(0,0,0,0.1), rgba(0,229,255,0.08), rgba(0,0,0,0.2));
+      pointer-events:none;
+    }
+
+    .hero-content{
+      max-width:700px;
+      animation:fadeIn 1.5s ease;
+      position:relative;
+      z-index:1;
+    }
+
+    .hero-art{
+      position:relative;
+      z-index:1;
+      width:min(46%, 560px);
+      animation:fadeIn 1.8s ease;
+    }
+
+    .hero-art img{
+      width:100%;
+      height:auto;
+      display:block;
+      filter:drop-shadow(0 20px 36px rgba(0,0,0,0.55));
+    }
+
+    .hero h1{
+      font-size:68px;
+      line-height:1.1;
+      margin-bottom:20px;
+      font-weight:800;
+    }
+
+    .hero h1 span{
+      color:#00e5ff;
+      text-shadow:0 0 20px #00e5ff;
+    }
+
+    .hero p{
+      font-size:18px;
+      line-height:1.8;
+      color:#d9d9d9;
+      margin-bottom:35px;
+    }
+
+    .hero-btns{
+      display:flex;
+      gap:20px;
+    }
+
+    .btn{
+      padding:15px 34px;
+      border-radius:40px;
+      font-size:15px;
+      font-weight:600;
+      transition:0.4s;
+      display:inline-block;
+    }
+
+    .btn-primary{
+      background:#00e5ff;
+      color:#000;
+      box-shadow:0 0 25px #00e5ff;
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-5px);
+    }
+
+    .btn-outline{
+      border:1px solid #00e5ff;
+      color:#00e5ff;
+    }
+
+    .btn-outline:hover{
+      background:#00e5ff;
+      color:#000;
+    }
+
+    /* SECTION */
+
+    section{
+      padding:100px 7%;
+    }
+
+    section[id]{
+      scroll-margin-top:100px;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:70px;
+    }
+
+    .section-title h2{
+      font-size:46px;
+      margin-bottom:15px;
+      color:#00e5ff;
+    }
+
+    .section-title p{
+      color:#bdbdbd;
+      max-width:800px;
+      margin:auto;
+      line-height:1.8;
+    }
+
+    /* SERVICES */
+
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:30px;
+    }
+
+    .service-card{
+      background:#131b29;
+      border:1px solid rgba(255,255,255,0.06);
+      padding:35px;
+      border-radius:24px;
+      transition:0.4s;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .service-card::before{
+      content:"";
+      position:absolute;
+      width:180px;
+      height:180px;
+      top:-90px;
+      right:-90px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(0,229,255,0.18), transparent 70%);
+      transition:0.4s;
+    }
+
+    .service-card:hover{
+      transform:translateY(-10px);
+      border-color:#00e5ff;
+      box-shadow:0 0 30px rgba(0,229,255,0.25);
+    }
+
+    .service-card:hover::before{
+      transform:scale(1.2);
+    }
+
+    .service-card h3{
+      color:#00e5ff;
+      margin-bottom:20px;
+      font-size:24px;
+    }
+
+    .service-card ul{
+      padding-left:18px;
+      color:#d7d7d7;
+      line-height:2;
+    }
+
+    /* CLIENTS */
+
+    .clients{
+      background:#09111f;
+    }
+
+    .client-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .client-box{
+      background:#121c2b;
+      padding:30px;
+      border-radius:18px;
+      text-align:center;
+      transition:0.3s;
+      border:1px solid rgba(255,255,255,0.05);
+    }
+
+    .client-box:hover{
+      background:#00e5ff;
+      color:#000;
+      transform:scale(1.05);
+    }
+
+    /* WHY US */
+
+    .why-us{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:40px;
+      align-items:center;
+    }
+
+    .why-card{
+      background:#131b29;
+      padding:35px;
+      border-radius:22px;
+      border-left:5px solid #00e5ff;
+    }
+
+    .why-card h3{
+      margin-bottom:15px;
+      color:#00e5ff;
+    }
+
+    .why-card p{
+      line-height:1.8;
+      color:#d6d6d6;
+    }
+
+    /* PORTFOLIO */
+
+    .portfolio-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:24px;
+    }
+
+    .portfolio-card{
+      min-height:320px;
+      border-radius:24px;
+      overflow:hidden;
+      position:relative;
+      border:1px solid rgba(255,255,255,0.12);
+      background-size:cover;
+      background-position:center;
+      transition:0.45s ease;
+      box-shadow:0 12px 30px rgba(0,0,0,0.35);
+    }
+
+    .portfolio-card::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to top, rgba(0,0,0,0.82), rgba(0,0,0,0.14));
+    }
+
+    .portfolio-content{
+      position:absolute;
+      left:0;
+      right:0;
+      bottom:0;
+      padding:22px;
+      z-index:1;
+    }
+
+    .portfolio-content h3{
+      color:#00e5ff;
+      margin-bottom:8px;
+      font-size:20px;
+    }
+
+    .portfolio-content p{
+      color:#ececec;
+      line-height:1.6;
+      font-size:14px;
+    }
+
+    .portfolio-card:hover{
+      transform:translateY(-8px) scale(1.02);
+      box-shadow:0 0 35px rgba(0,229,255,0.25);
+    }
+
+    /* CINEMATIC FEATURES */
+
+    .cinematic-wrap{
+      margin-top:90px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:24px;
+    }
+
+    .cinematic-card{
+      background:linear-gradient(160deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+      border:1px solid rgba(255,255,255,0.12);
+      border-radius:22px;
+      padding:28px;
+      backdrop-filter:blur(10px);
+      transition:0.3s;
+    }
+
+    .cinematic-card h3{
+      color:#00e5ff;
+      margin-bottom:14px;
+      font-size:22px;
+    }
+
+    .cinematic-card p{
+      color:#dadada;
+      line-height:1.8;
+      font-size:14px;
+    }
+
+    .cinematic-card:hover{
+      transform:translateY(-6px);
+      border-color:rgba(0,229,255,0.6);
+      box-shadow:0 0 26px rgba(0,229,255,0.22);
+    }
+
+    /* CTA */
+
+    .cta{
+      text-align:center;
+      background:
+      linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+      url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1600&auto=format&fit=crop') center/cover;
+      border-radius:30px;
+      padding:90px 40px;
+      margin:100px 7%;
+    }
+
+    .cta h2{
+      font-size:52px;
+      margin-bottom:20px;
+    }
+
+    .cta p{
+      max-width:800px;
+      margin:auto;
+      line-height:1.9;
+      color:#ddd;
+      margin-bottom:35px;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#060b12;
+      padding:60px 7%;
+    }
+
+    .footer-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:40px;
+    }
+
+    .footer-box h3{
+      margin-bottom:20px;
+      color:#00e5ff;
+    }
+
+    .footer-box p,
+    .footer-box li{
+      color:#c7c7c7;
+      line-height:2;
+      list-style:none;
+    }
+
+    .copyright{
+      text-align:center;
+      margin-top:50px;
+      color:#888;
+      font-size:14px;
+    }
+
+    /* FLOATING SOCIAL BUTTONS */
+
+    .floating-social{
+      position:fixed;
+      right:18px;
+      top:50%;
+      transform:translateY(-50%);
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      z-index:1200;
+    }
+
+    .social-btn{
+      width:48px;
+      height:48px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:13px;
+      font-weight:700;
+      color:#fff;
+      border:1px solid rgba(255,255,255,0.25);
+      box-shadow:0 8px 20px rgba(0,0,0,0.35);
+      transition:0.3s ease;
+      position:relative;
+    }
+
+    .social-btn::after{
+      content:attr(data-label);
+      position:absolute;
+      right:58px;
+      white-space:nowrap;
+      background:#121c2b;
+      color:#fff;
+      padding:7px 11px;
+      border-radius:8px;
+      font-size:12px;
+      opacity:0;
+      transform:translateX(8px);
+      pointer-events:none;
+      transition:0.3s;
+      border:1px solid rgba(255,255,255,0.15);
+    }
+
+    .social-btn:hover{
+      transform:translateX(-6px) scale(1.08);
+      box-shadow:0 0 24px rgba(0,229,255,0.35);
+    }
+
+    .social-btn:hover::after{
+      opacity:1;
+      transform:translateX(0);
+    }
+
+    .social-call{ background:#0d6efd; }
+    .social-whatsapp{ background:#25D366; color:#042f14; }
+    .social-facebook{ background:#1877f2; }
+    .social-instagram{
+      background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+    }
+
+    /* SCROLL REVEAL */
+
+    .reveal{
+      opacity:0;
+      transform:translateY(30px);
+      transition:opacity 0.8s ease, transform 0.8s ease;
+      will-change:opacity, transform;
+    }
+
+    .reveal.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      .reveal,
+      .reveal.show{
+        opacity:1;
+        transform:none;
+        transition:none;
+      }
+    }
+
+    /* ANIMATION */
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    /* MOBILE */
+
+    @media(max-width:768px){
+
+      nav{
+        padding:12px 5%;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+      }
+
+      .logo{
+        font-size:22px;
+      }
+
+      nav ul{
+        display:flex;
+        width:100%;
+        gap:14px;
+        overflow-x:auto;
+        -webkit-overflow-scrolling:touch;
+        padding-bottom:4px;
+      }
+
+      nav ul::-webkit-scrollbar{
+        height:0;
+      }
+
+      nav ul li a{
+        font-size:13px;
+        padding:7px 12px;
+        border:1px solid rgba(255,255,255,0.16);
+        border-radius:999px;
+        white-space:nowrap;
+        display:inline-block;
+      }
+
+      section{
+        padding:72px 5%;
+      }
+
+      .hero{
+        height:auto;
+        min-height:88vh;
+        padding:150px 5% 78px;
+      }
+
+      .hero-content{
+        max-width:100%;
+      }
+
+      .hero-art{
+        display:none;
+      }
+
+      .hero h1{
+        font-size:34px;
+        line-height:1.2;
+      }
+
+      .hero p{
+        font-size:15px;
+        line-height:1.75;
+        margin-bottom:24px;
+      }
+
+      .hero-btns{
+        flex-direction:column;
+        gap:12px;
+      }
+
+      .btn{
+        width:100%;
+        text-align:center;
+        padding:13px 20px;
+      }
+
+      .section-title{
+        margin-bottom:40px;
+      }
+
+      .section-title h2{
+        font-size:30px;
+      }
+
+      .section-title p{
+        font-size:15px;
+      }
+
+      .services-grid,
+      .client-grid,
+      .why-us,
+      .portfolio-grid,
+      .cinematic-wrap,
+      .footer-grid{
+        grid-template-columns:1fr;
+        gap:18px;
+      }
+
+      .service-card,
+      .why-card,
+      .cinematic-card,
+      .client-box{
+        padding:24px;
+      }
+
+      .portfolio-card{
+        min-height:250px;
+      }
+
+      .cta h2{
+        font-size:30px;
+      }
+
+      .cta{
+        margin:70px 5%;
+        padding:56px 20px;
+        border-radius:22px;
+      }
+
+      .floating-social{
+        right:10px;
+        bottom:10px;
+        top:auto;
+        transform:none;
+        flex-direction:row;
+        gap:10px;
+        padding:8px;
+        border-radius:999px;
+        background:rgba(6,11,18,0.8);
+        border:1px solid rgba(255,255,255,0.12);
+        backdrop-filter:blur(8px);
+      }
+
+      .social-btn{
+        width:42px;
+        height:42px;
+        font-size:11px;
+      }
+
+      .social-btn::after{
+        display:none;
+      }
+
+    }
+
+    @media(max-width:480px){
+
+      .logo{
+        font-size:20px;
+      }
+
+      .hero h1{
+        font-size:30px;
+      }
+
+      .hero p,
+      .section-title p,
+      .cinematic-card p,
+      .portfolio-content p,
+      .why-card p{
+        font-size:14px;
+      }
+
+      .section-title h2,
+      .cta h2{
+        font-size:26px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <div class="logo">Gerald Ochieng <span>Signage</span></div>
+
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#about">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+      <h1>
+        Nairobi’s Premium
+        <span>Signage & Branding</span>
+        Company
+      </h1>
+
+      <p>
+        Gerald Ochieng Signage & Branding Company delivers world-class commercial signage,
+        LED displays, corporate branding, vehicle wraps, billboards, event branding,
+        and premium architectural signage solutions across Kenya.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#contact" class="btn btn-outline">Request Quotation</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img src="assets/hero-right-signage-pen-paint.svg" alt="3D signages drawing with pen and paint" loading="eager" />
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section id="services">
+
+    <div class="section-title">
+      <h2>Our Services</h2>
+
+      <p>
+        We create high-impact visual branding solutions that increase business visibility,
+        customer attraction, and brand authority.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <h3>Commercial Shop Signage</h3>
+
+        <ul>
+          <li>Shopfront Signs</li>
+          <li>Illuminated LED Signs</li>
+          <li>Acrylic 3D Letters</li>
+          <li>Lightboxes</li>
+          <li>Reception Signs</li>
+          <li>Window Branding</li>
+          <li>Directional Signs</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Corporate Branding</h3>
+
+        <ul>
+          <li>Office Branding</li>
+          <li>Reception Logos</li>
+          <li>Wall Graphics</li>
+          <li>Safety Signs</li>
+          <li>Parking Signage</li>
+          <li>Pylon Signs</li>
+          <li>Directional Systems</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Outdoor Advertising</h3>
+
+        <ul>
+          <li>Billboards</li>
+          <li>LED Digital Screens</li>
+          <li>Transit Advertising</li>
+          <li>Pole Advertising</li>
+          <li>Highway Signage</li>
+          <li>Campaign Advertising</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Vehicle Branding</h3>
+
+        <ul>
+          <li>Vehicle Wraps</li>
+          <li>Fleet Branding</li>
+          <li>Bus Branding</li>
+          <li>Motorcycle Branding</li>
+          <li>Taxi Branding</li>
+          <li>Corporate Fleet Graphics</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Printing & Graphics</h3>
+
+        <ul>
+          <li>Banners</li>
+          <li>Flyers</li>
+          <li>Business Cards</li>
+          <li>Posters</li>
+          <li>Roll-up Banners</li>
+          <li>Exhibition Materials</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Digital Signage</h3>
+
+        <ul>
+          <li>LED Screens</li>
+          <li>Interactive Displays</li>
+          <li>Digital Menu Boards</li>
+          <li>Church LED Displays</li>
+          <li>Smart Advertising Displays</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Event Branding</h3>
+
+        <ul>
+          <li>Stage Branding</li>
+          <li>Conference Displays</li>
+          <li>Red Carpet Branding</li>
+          <li>Event Banners</li>
+          <li>Exhibition Booths</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Architectural Signage</h3>
+
+        <ul>
+          <li>Stainless Steel Letters</li>
+          <li>Brass Signage</li>
+          <li>Wayfinding Systems</li>
+          <li>Hotel Signage</li>
+          <li>Mall Directories</li>
+          <li>Monument Signs</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Retail Interior Branding</h3>
+
+        <ul>
+          <li>Shelf Talkers</li>
+          <li>Hanging Ceiling Signs</li>
+          <li>In-store Navigation</li>
+          <li>POS Display Units</li>
+          <li>Promo Display Walls</li>
+          <li>Branded Checkout Areas</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Hospitality Sign Systems</h3>
+
+        <ul>
+          <li>Hotel Wayfinding</li>
+          <li>Room Number Plates</li>
+          <li>Reception Backlit Logos</li>
+          <li>Safety & Compliance Signs</li>
+          <li>Directory Totems</li>
+          <li>Restaurant Menu Boards</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Premium Fabrication</h3>
+
+        <ul>
+          <li>Metal Laser Cut Letters</li>
+          <li>Acrylic Edge-Lit Panels</li>
+          <li>3D Channel Letters</li>
+          <li>Brushed Steel Finishes</li>
+          <li>UV Printed Panels</li>
+          <li>Durable Weatherproof Coatings</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Maintenance & Upgrades</h3>
+
+        <ul>
+          <li>LED Module Replacements</li>
+          <li>Sign Refurbishment</li>
+          <li>Cleaning & Restoration</li>
+          <li>Power Supply Upgrades</li>
+          <li>Routine Inspection Services</li>
+          <li>Emergency Repair Response</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CLIENTS -->
+
+  <section class="clients" id="clients">
+
+    <div class="section-title">
+      <h2>Industries We Serve</h2>
+
+      <p>
+        We provide branding and signage solutions for businesses,
+        organizations, institutions, and events across Kenya.
+      </p>
+    </div>
+
+    <div class="client-grid">
+
+      <div class="client-box">Restaurants</div>
+      <div class="client-box">Hotels</div>
+      <div class="client-box">Banks</div>
+      <div class="client-box">Churches</div>
+      <div class="client-box">Universities</div>
+      <div class="client-box">NGOs</div>
+      <div class="client-box">Shopping Malls</div>
+      <div class="client-box">Government Offices</div>
+      <div class="client-box">Real Estate Firms</div>
+      <div class="client-box">Supermarkets</div>
+
+    </div>
+
+  </section>
+
+  <!-- PORTFOLIO -->
+
+  <section id="portfolio">
+
+    <div class="section-title">
+      <h2>Cinematic Project Showcase</h2>
+      <p>
+        Explore selected signage and branding executions designed to command attention,
+        elevate brand presence, and convert foot traffic into customers.
+      </p>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop');">
+        <div class="portfolio-content">
+          <h3>Luxury Storefront Lighting</h3>
+          <p>Backlit channel letters with premium acrylic finish for strong night visibility.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop');">
+        <div class="portfolio-content">
+          <h3>Corporate Office Branding</h3>
+          <p>Modern glass wall graphics and reception identity elements for executive spaces.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop');">
+        <div class="portfolio-content">
+          <h3>Digital Billboard Campaign</h3>
+          <p>High-contrast digital creative for roadside campaigns and urban audience reach.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1500336624523-d727130c3328?q=80&w=1200&auto=format&fit=crop');">
+        <div class="portfolio-content">
+          <h3>Vehicle Fleet Transformation</h3>
+          <p>Full-wrap branding system applied across multiple vehicles with visual consistency.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop');">
+        <div class="portfolio-content">
+          <h3>Retail Mall Wayfinding</h3>
+          <p>Clear directional systems and directory signage for improved visitor navigation.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop');">
+        <div class="portfolio-content">
+          <h3>Restaurant Visual Identity</h3>
+          <p>Exterior signage and indoor branded environments crafted for customer experience.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cinematic-wrap">
+      <div class="cinematic-card">
+        <h3>Cinematic Lighting</h3>
+        <p>
+          We use dramatic contrast, controlled glow, and precision LED temperatures
+          to make every sign feel premium both day and night.
+        </p>
+      </div>
+
+      <div class="cinematic-card">
+        <h3>Elegant Material Palette</h3>
+        <p>
+          From brushed metals and crystal acrylics to deep matte surfaces, we curate
+          textures that communicate trust, luxury, and long-term durability.
+        </p>
+      </div>
+
+      <div class="cinematic-card">
+        <h3>Story-Driven Installations</h3>
+        <p>
+          Every installation is structured like a visual narrative—capturing attention,
+          guiding movement, and leaving a strong brand memory for your audience.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- WHY US -->
+
+  <section id="about">
+
+    <div class="section-title">
+      <h2>Why Choose Us</h2>
+    </div>
+
+    <div class="why-us">
+
+      <div class="why-card">
+        <h3>Modern Fabrication Technology</h3>
+
+        <p>
+          We use advanced LED systems, premium acrylic materials,
+          CNC fabrication, and precision installation methods to deliver
+          world-class signage quality.
+        </p>
+      </div>
+
+      <div class="why-card">
+        <h3>Creative & Impactful Designs</h3>
+
+        <p>
+          Our design team develops visually striking branding concepts
+          that improve visibility, attract customers, and strengthen
+          business identity.
+        </p>
+      </div>
+
+      <div class="why-card">
+        <h3>Nationwide Installation</h3>
+
+        <p>
+          We handle fabrication, transport, installation, and maintenance
+          services for clients across Nairobi and all counties in Kenya.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+
+  <div class="cta">
+
+    <h2>Transform Your Brand Visibility</h2>
+
+    <p>
+      From illuminated storefronts and vehicle wraps to LED billboards and
+      corporate branding, Gerald Ochieng Signage & Branding Company helps
+      businesses dominate attention and build strong visual presence.
+    </p>
+
+    <a href="#contact" class="btn btn-primary">
+      Get Started Today
+    </a>
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <div class="floating-social">
+    <a href="tel:+254797539970" class="social-btn social-call" data-label="Call: +254797539970" aria-label="Call us">TEL</a>
+    <a href="https://wa.me/254797539970" target="_blank" class="social-btn social-whatsapp" data-label="WhatsApp: +254797539970" aria-label="Chat on WhatsApp">WA</a>
+    <a href="https://facebook.com" target="_blank" class="social-btn social-facebook" data-label="Facebook" aria-label="Facebook">f</a>
+    <a href="https://instagram.com" target="_blank" class="social-btn social-instagram" data-label="Instagram" aria-label="Instagram">IG</a>
+  </div>
+
+  <footer id="contact">
+
+    <div class="footer-grid">
+
+      <div class="footer-box">
+        <h3>Gerald Ochieng Signage</h3>
+
+        <p>
+          Nairobi’s trusted signage and branding partner delivering
+          premium commercial, corporate, digital, and architectural
+          signage solutions.
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Services</h3>
+
+        <ul>
+          <li>3D LED Signs</li>
+          <li>Vehicle Branding</li>
+          <li>Billboards</li>
+          <li>Office Branding</li>
+          <li>Digital Signage</li>
+        </ul>
+      </div>
+
+      <div class="footer-box">
+        <h3>Contact</h3>
+
+        <p>Email: info@geraldsignage.co.ke</p>
+        <p>Tel: +254797539970</p>
+        <p>WhatsApp: +254797539970</p>
+        <p>Nairobi, Kenya</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Gerald Ochieng Signage & Branding Company. All Rights Reserved.
+    </div>
+
+  </footer>
+
+  <script>
+    const revealTargets = document.querySelectorAll(
+      '.section-title, .service-card, .client-box, .portfolio-card, .cinematic-card, .why-card, .cta'
+    );
+
+    revealTargets.forEach((element) => {
+      element.classList.add('reveal');
+    });
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.18,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealTargets.forEach((element) => observer.observe(element));
+  </script>
+
+</body>
+</html>
